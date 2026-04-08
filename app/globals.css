@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Girly, elegant — dusty rose & mauve, no neon; typography via Next fonts */
+:root {
+  /* Surfaces */
+  --pink-50: #faf7f9;
+  --pink-100: #f2eaee;
+  --pink-200: #e0d0d9;
+  --pink-300: #c9b3c0;
+  --pink-400: #a67f8e;
+  --pink-500: #8a6b78;
+  --cream: #fffdf9;
+  --brown: #5a4a52;
+  --brown-muted: #8b7a85;
+  --gold: #b8956a;
+
+  /* Macro accents (soft, harmonious — sugar is mauve, not green) */
+  --macro-protein: #e5d0d6;
+  --macro-fat: #ebe2dc;
+  --macro-carbs: #dcd6e6;
+  --macro-sugar: #e4d6e3;
+
+  /* Water — dusty blue–grey, not pool cyan */
+  --water-light: #c5d2db;
+  --water-mid: #a8bac8;
+  --water-deep: #8fa6b4;
+
+  --shadow-soft: 0 8px 32px rgba(90, 74, 82, 0.07);
+  --shadow-button: 0 4px 20px rgba(90, 74, 82, 0.1);
+}
+
+body {
+  background: var(--pink-50);
+  color: var(--brown);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "kern" 1;
+  letter-spacing: 0.01em;
+}
+
+::selection {
+  background: var(--pink-200);
+  color: var(--brown);
+}
